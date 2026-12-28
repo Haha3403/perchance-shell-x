@@ -1,0 +1,9 @@
+// @version 1.0.0
+package javax.microedition.io;
+
+import java.io.IOException;
+
+public class ConnectionNotFoundException extends IOException {
+    public ConnectionNotFoundException() { super(); }
+    public ConnectionNotFoundException(String s) { super(s); }
+}
